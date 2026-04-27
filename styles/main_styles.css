@@ -4,3 +4,7 @@ body {
 }
 footer {font-size: smaller;
 color: grey;}
+
+h2 {
+    color: magenta;
+}
