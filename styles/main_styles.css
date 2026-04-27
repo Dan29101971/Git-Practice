@@ -5,6 +5,12 @@ body {
 footer {font-size: smaller;
 color: grey;}
 
+
 li {
-    color: green;
+    color: rgb(5, 189, 51);
+}
+
+h2 {
+    color: rgb(0, 255, 0);
+
 }
